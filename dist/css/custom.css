@@ -1,0 +1,985 @@
+/* ======================== GLOBAL BLUE COLOR OVERRIDE ======================== */
+/* Force all Bootstrap success/green colors to professional blue palette */
+:root {
+  --bs-success: #3498db;
+  --bs-green: #3498db;
+}
+
+.truncate {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+  font-size: smaller;
+  font-style: italic;
+}
+
+/* Smooth scrolling */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Remove outline on focus */
+*:focus {
+  outline: none;
+}
+
+.truncate-1 {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  display: -webkit-box;
+  -webkit-line-clamp: 1;
+  -webkit-box-orient: vertical;
+}
+
+.truncate-2 {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+}
+
+.truncate-3 {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+}
+
+.modal-dialog.large {
+  width: 80% !important;
+  max-width: unset;
+}
+
+.modal-dialog.mid-large {
+  width: 50% !important;
+  max-width: unset;
+}
+
+@media (max-width: 900px) {
+  .modal-dialog.large {
+    width: 100% !important;
+    max-width: unset;
+  }
+  .modal-dialog.mid-large {
+    width: 100% !important;
+    max-width: unset;
+  }
+  .modal-dialog {
+    margin: unset !important;
+  }
+}
+
+#viewer_modal .btn-close {
+  position: absolute;
+  z-index: 999999;
+  /*right: -4.5em;*/
+  background: unset;
+  color: white;
+  border: unset;
+  font-size: 27px;
+  top: 0;
+}
+
+#viewer_modal .modal-dialog {
+  width: 80%;
+  max-width: unset;
+  height: calc(90%);
+  max-height: unset;
+}
+
+#viewer_modal .modal-content {
+  background: black;
+  border: unset;
+  height: calc(100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+#viewer_modal img,
+#viewer_modal video {
+  max-height: calc(100%);
+  max-width: calc(100%);
+}
+
+table.dataTable th,
+table.dataTable td {
+  padding: 5px !important;
+}
+
+.card.d-flex {
+  flex-direction: row !important;
+}
+
+.card.d-flex > img {
+  width: 20% !important;
+}
+
+.card.d-flex > .card-body {
+  width: 80% !important;
+}
+
+span.btn {
+  cursor: unset;
+}
+
+span.btn:hover {
+  background: inherit;
+}
+
+#tourCarousel {
+  height: 50vh !important;
+}
+
+#tourCarousel img {
+  object-fit: fill;
+}
+
+div.stars {
+  width: auto;
+  display: inline-block;
+}
+
+.mt-200 {
+  margin-top: 200px;
+}
+
+input.star {
+  display: none;
+}
+
+label.star {
+  float: right;
+  /* padding: 10px; */
+  font-size: 30px;
+  color: #333333;
+  transition: all 0.2s;
+}
+
+input.star:checked ~ label.star:before {
+  content: "\2605";
+  color: #ffc800;
+  transition: all 0.25s;
+}
+
+input.star-5:checked ~ label.star:before {
+  color: #ffc800;
+  /* text-shadow: 0 0 20px #952 */
+}
+
+input.star-1:checked ~ label.star:before {
+  color: #f62;
+}
+
+label.star:hover {
+  transform: rotate(-15deg) scale(1.3);
+}
+
+label.star:before {
+  content: "\2605";
+  font-family: FontAwesome;
+}
+
+.product-holder {
+  background-color: #fff;
+  height: 20vh !important;
+  width: 100% !important;
+}
+
+.product-cover {
+  width: 100% !important;
+  height: 100% !important;
+  object-fit: scale-down !important;
+  object-position: center center;
+  transition: all ease-in 0.3s;
+}
+
+a.card.product-item:hover {
+  background: #ebebebb8;
+}
+
+a.card.product-item:hover .product-cover {
+  transform: scale(1.2);
+}
+
+.login-page {
+  overflow-x: hidden !important;
+}
+
+.note-modal .form-group.note-form-group.note-group-select-from-files {
+  display: none;
+}
+
+/* Override ALL Bootstrap success/green colors to blue */
+.bg-success,
+.bg-success-light,
+.card-success {
+  background: linear-gradient(135deg, #3498db 0%, #2980b9 100%) !important;
+  color: white !important;
+}
+
+.btn-success,
+.badge-success,
+.alert-success {
+  background: linear-gradient(135deg, #3498db 0%, #2980b9 100%) !important;
+  border-color: #2980b9 !important;
+  color: white !important;
+}
+
+.text-success {
+  color: #3498db !important;
+}
+
+.border-success {
+  border-color: #3498db !important;
+}
+
+/* Override Bootstrap green colors */
+.bg-green {
+  background: linear-gradient(135deg, #3498db 0%, #2980b9 100%) !important;
+}
+
+.text-green {
+  color: #3498db !important;
+}
+
+/* AdminLTE theme overrides */
+.bg-gradient-success {
+  background: linear-gradient(135deg, #3498db 0%, #2980b9 100%) !important;
+}
+
+.card-outline-success {
+  border-top-color: #3498db !important;
+}
+
+/* Modal and dialog styling */
+.modal-content {
+  border-radius: 12px;
+  border: none;
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.15);
+}
+
+.modal-header {
+  background: linear-gradient(135deg, #3498db 0%, #2980b9 100%);
+  color: white;
+  border: none;
+  border-radius: 12px 12px 0 0;
+}
+
+.modal-title {
+  font-weight: 700;
+  font-size: 1.2rem;
+}
+
+/* Footer styling */
+footer {
+  background: linear-gradient(135deg, #2c3e50 0%, #34495e 100%) !important;
+  border-top: 3px solid #3498db;
+}
+
+/* Badge styles */
+.badge {
+  border-radius: 20px;
+  padding: 0.4rem 0.8rem;
+  font-weight: 600;
+}
+
+/* Link styles */
+a {
+  color: #3498db;
+  transition: all 0.3s ease;
+}
+
+a:hover {
+  color: #2980b9;
+  text-decoration: none;
+}
+
+/* ======================== MODERN UI THEME ======================== */
+/* Professional Blue Palette */
+:root {
+  --primary-blue: #3498db;
+  --primary-dark: #2980b9;
+  --primary-light: #ecf0f1;
+  --primary-accent: #1e90ff;
+  --secondary-blue: #5dade2;
+  --text-dark: #2c3e50;
+  --text-light: #7f8c8d;
+  --border-color: #bdc3c7;
+  --shadow-sm: 0 2px 4px rgba(0, 0, 0, 0.08);
+  --shadow-md: 0 4px 8px rgba(0, 0, 0, 0.12);
+  --shadow-lg: 0 8px 16px rgba(0, 0, 0, 0.15);
+}
+
+/* ======================== GLOBAL STYLES ======================== */
+body {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+  min-height: 100vh;
+  color: var(--text-dark);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+/* ======================== GRADIENT BACKGROUNDS ======================== */
+.bg-gradient-teal,
+.bg-teal {
+  background: linear-gradient(135deg, #3498db 0%, #2980b9 100%) !important;
+  box-shadow: var(--shadow-lg);
+}
+
+.bg-gradient-success {
+  background: linear-gradient(135deg, #3498db 0%, #2980b9 100%) !important;
+}
+
+.card-success:not(.card-outline) > .card-header {
+  background-color: #3498db !important;
+}
+
+.navbar-dark {
+  background: linear-gradient(135deg, #3498db 0%, #2980b9 100%) !important;
+  box-shadow: var(--shadow-lg);
+  border-bottom: none;
+}
+
+.sidebar-dark-teal {
+  background: linear-gradient(to bottom, #3498db, #2980b9) !important;
+}
+
+.sidebar-dark-success {
+  background: linear-gradient(to bottom, #3498db, #2980b9) !important;
+}
+
+.brand-link.bg-success {
+  background: linear-gradient(135deg, #3498db 0%, #2980b9 100%) !important;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+/* ======================== CARDS & CONTAINERS ======================== */
+.card {
+  border: none;
+  border-radius: 12px;
+  box-shadow: var(--shadow-md);
+  transition: all 0.3s ease;
+  background-color: #ffffff;
+  overflow: hidden;
+}
+
+.card:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-lg);
+}
+
+.card-header {
+  background: linear-gradient(135deg, #3498db 0%, #5dade2 100%);
+  border: none;
+  color: white;
+  font-weight: 600;
+  padding: 1.25rem;
+  font-size: 1.1rem;
+}
+
+.card-body {
+  padding: 1.5rem;
+}
+
+.card-footer {
+  background-color: #f8f9fa;
+  border-top: 1px solid #e9ecef;
+  padding: 1rem 1.5rem;
+}
+
+/* ======================== BUTTONS ======================== */
+.btn {
+  border-radius: 8px;
+  font-weight: 600;
+  padding: 0.6rem 1.2rem;
+  transition: all 0.3s ease;
+  border: none;
+  box-shadow: var(--shadow-sm);
+}
+
+.btn:hover {
+  box-shadow: var(--shadow-md);
+  transform: translateY(-2px);
+}
+
+.btn-primary,
+.btn-success {
+  background: linear-gradient(135deg, #3498db 0%, #2980b9 100%);
+  border: none;
+}
+
+.btn-primary:hover,
+.btn-success:hover {
+  background: linear-gradient(135deg, #2980b9 0%, #1e5f8f 100%);
+}
+
+.btn-primary:focus,
+.btn-success:focus {
+  box-shadow: 0 0 0 3px rgba(52, 152, 219, 0.25);
+}
+
+.btn-secondary {
+  background-color: #95a5a6;
+  color: white;
+}
+
+.btn-secondary:hover {
+  background-color: #7f8c8d;
+}
+
+.btn-outline-primary {
+  color: #3498db;
+  border: 2px solid #3498db;
+}
+
+.btn-outline-primary:hover {
+  background-color: #3498db;
+  color: white;
+}
+
+/* ======================== BADGES ======================== */
+.badge {
+  border-radius: 20px;
+  padding: 0.4rem 0.8rem;
+  font-weight: 600;
+  font-size: 0.85rem;
+}
+
+.badge-success {
+  background: linear-gradient(135deg, #3498db 0%, #2980b9 100%);
+  color: white;
+}
+
+.badge-danger {
+  background: linear-gradient(135deg, #e74c3c 0%, #c0392b 100%);
+  color: white;
+}
+
+/* ======================== FORMS ======================== */
+.form-control,
+.form-select {
+  border-radius: 8px;
+  border: 2px solid #ecf0f1;
+  padding: 0.75rem 1rem;
+  transition: all 0.3s ease;
+  font-size: 0.95rem;
+}
+
+.form-control:focus,
+.form-select:focus {
+  border-color: #3498db;
+  box-shadow: 0 0 0 3px rgba(52, 152, 219, 0.1);
+}
+
+.form-label {
+  font-weight: 600;
+  color: var(--text-dark);
+  margin-bottom: 0.5rem;
+}
+
+/* ======================== LINKS ======================== */
+a {
+  color: #3498db;
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+
+a:hover {
+  color: #2980b9;
+  text-decoration: none;
+}
+
+/* ======================== TABLES ======================== */
+table {
+  border-collapse: collapse;
+}
+
+table thead th {
+  background: linear-gradient(135deg, #3498db 0%, #2980b9 100%);
+  color: white;
+  font-weight: 600;
+  border: none;
+  padding: 1rem;
+}
+
+table tbody tr {
+  transition: all 0.2s ease;
+  border-bottom: 1px solid #ecf0f1;
+}
+
+table tbody tr:hover {
+  background-color: #f8f9fa;
+}
+
+/* ======================== MODALS ======================== */
+.modal-content {
+  border: none;
+  border-radius: 12px;
+  box-shadow: var(--shadow-lg);
+}
+
+.modal-header {
+  background: linear-gradient(135deg, #3498db 0%, #2980b9 100%);
+  color: white;
+  border: none;
+  border-radius: 12px 12px 0 0;
+}
+
+.modal-title {
+  font-weight: 700;
+  font-size: 1.3rem;
+}
+
+/* ======================== ALERTS ======================== */
+.alert {
+  border: none;
+  border-radius: 10px;
+  border-left: 4px solid;
+  box-shadow: var(--shadow-sm);
+}
+
+.alert-success {
+  background-color: #d5f4e6;
+  border-left-color: #3498db;
+  color: #0e5738;
+}
+
+.alert-danger {
+  background-color: #fadbd8;
+  border-left-color: #e74c3c;
+  color: #78281f;
+}
+
+.alert-warning {
+  background-color: #fdebd0;
+  border-left-color: #f39c12;
+  color: #7d6608;
+}
+
+/* ======================== NAVIGATION ======================== */
+.navbar {
+  padding: 1rem 0;
+  border-bottom: none;
+}
+
+.navbar-brand {
+  font-weight: 700;
+  font-size: 1.3rem;
+  color: white !important;
+}
+
+.nav-link {
+  color: rgba(255, 255, 255, 0.8) !important;
+  font-weight: 500;
+  transition: all 0.3s ease;
+  margin: 0 0.5rem;
+}
+
+.nav-link:hover {
+  color: white !important;
+  transform: scale(1.05);
+}
+
+/* ======================== SIDEBAR & ADMIN ======================== */
+.main-sidebar {
+  box-shadow: 2px 0 8px rgba(0, 0, 0, 0.1);
+}
+
+.nav-item > .nav-link {
+  border-left: 3px solid transparent;
+  transition: all 0.3s ease;
+}
+
+.nav-item > .nav-link:hover {
+  border-left-color: #5dade2;
+  background-color: rgba(255, 255, 255, 0.1);
+}
+
+.nav-item > .nav-link.active {
+  border-left-color: #1e90ff;
+  background: linear-gradient(90deg, rgba(255, 255, 255, 0.1), transparent);
+  font-weight: 600;
+}
+
+.main-footer {
+  background: linear-gradient(135deg, #2c3e50 0%, #34495e 100%);
+  color: white;
+  border-top: 3px solid #3498db;
+  padding: 1.5rem;
+}
+
+/* ======================== CONTENT HEADERS ======================== */
+.content {
+  border-radius: 12px;
+  padding: 2rem;
+  margin-bottom: 1.5rem;
+  box-shadow: var(--shadow-md);
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  color: var(--text-dark);
+  font-weight: 700;
+  line-height: 1.3;
+}
+
+h1 {
+  font-size: 2.5rem;
+}
+
+h2 {
+  font-size: 2rem;
+}
+
+h3 {
+  font-size: 1.5rem;
+}
+
+/* ======================== PRODUCT ITEMS ======================== */
+.product-item {
+  border-radius: 10px;
+  transition: all 0.3s ease;
+  border: none;
+  box-shadow: var(--shadow-sm);
+}
+
+.product-item:hover {
+  transform: translateY(-8px);
+  box-shadow: var(--shadow-lg);
+}
+
+.product-holder {
+  border-radius: 10px 10px 0 0;
+  background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+}
+
+/* ======================== ANIMATIONS ======================== */
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes slideInRight {
+  from {
+    opacity: 0;
+    transform: translateX(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+.fade-in-up {
+  animation: fadeInUp 0.6s ease-out;
+}
+
+.slide-in-right {
+  animation: slideInRight 0.6s ease-out;
+}
+
+/* ======================== BLUE PALETTE OVERRIDES ======================== */
+/* Override ALL Bootstrap success/green colors to professional blue */
+
+.bg-success,
+.bg-success-light {
+  background: linear-gradient(135deg, #3498db 0%, #2980b9 100%) !important;
+  color: white !important;
+}
+
+.btn-success {
+  background: linear-gradient(135deg, #3498db 0%, #2980b9 100%) !important;
+  border-color: #2980b9 !important;
+  color: white !important;
+}
+
+.btn-success:hover {
+  background: linear-gradient(135deg, #2980b9 0%, #1e5f8f 100%) !important;
+}
+
+.badge-success {
+  background: linear-gradient(135deg, #3498db 0%, #2980b9 100%) !important;
+  color: white !important;
+}
+
+.alert-success {
+  background-color: #d5f4e6;
+  border-left-color: #3498db !important;
+  color: #0e5738;
+}
+
+.text-success {
+  color: #3498db !important;
+}
+
+.border-success {
+  border-color: #3498db !important;
+}
+
+.bg-green {
+  background: linear-gradient(135deg, #3498db 0%, #2980b9 100%) !important;
+}
+
+.text-green {
+  color: #3498db !important;
+}
+
+.bg-gradient-success {
+  background: linear-gradient(135deg, #3498db 0%, #2980b9 100%) !important;
+}
+
+.card-outline-success {
+  border-top-color: #3498db !important;
+}
+
+.card-success .card-header {
+  background: linear-gradient(135deg, #3498db 0%, #2980b9 100%) !important;
+  color: white !important;
+}
+
+/* Form validation colors */
+.valid,
+.is-valid,
+.was-validated .form-control:valid {
+  border-color: #3498db !important;
+}
+
+.was-validated .form-control:valid:focus {
+  border-color: #2980b9 !important;
+  box-shadow: 0 0 0 0.2rem rgba(52, 152, 219, 0.25) !important;
+}
+
+/* Progress bar */
+.progress-bar {
+  background: linear-gradient(135deg, #3498db 0%, #2980b9 100%) !important;
+}
+
+/* List group active item */
+.list-group-item.active {
+  background: linear-gradient(135deg, #3498db 0%, #2980b9 100%) !important;
+  border-color: #2980b9 !important;
+}
+
+/* Pagination active */
+.pagination .page-link.active {
+  background: linear-gradient(135deg, #3498db 0%, #2980b9 100%) !important;
+  border-color: #2980b9 !important;
+}
+
+/* Nav pills active */
+.nav-pills .nav-link.active {
+  background: linear-gradient(135deg, #3498db 0%, #2980b9 100%) !important;
+}
+
+/* Dropdowns */
+.dropdown-item.active,
+.dropdown-item:active {
+  background: linear-gradient(135deg, #3498db 0%, #2980b9 100%) !important;
+}
+
+/* Footer  */
+footer {
+  background: linear-gradient(135deg, #2c3e50 0%, #34495e 100%) !important;
+  border-top: 3px solid #3498db !important;
+}
+
+/* ======================== ADMINLTE SIDEBAR OVERRIDES ======================== */
+/* Force blue colors for AdminLTE sidebars */
+
+.main-sidebar {
+  background: linear-gradient(to bottom, #2c3e50, #34495e) !important;
+}
+
+.sidebar-dark-success,
+.sidebar-dark-teal,
+.sidebar-light-success,
+.sidebar-light-teal {
+  background: linear-gradient(to bottom, #2c3e50, #34495e) !important;
+}
+
+.brand-link.bg-success {
+  background: linear-gradient(135deg, #3498db 0%, #2980b9 100%) !important;
+}
+
+/* Sidebar menu items */
+.nav-sidebar .nav-link {
+  color: rgba(255, 255, 255, 0.7);
+}
+
+.nav-sidebar .nav-link:hover {
+  color: white;
+  background-color: rgba(52, 152, 219, 0.2);
+}
+
+.nav-sidebar .nav-link.active {
+  background: linear-gradient(135deg, #3498db 0%, #2980b9 100%) !important;
+  color: white !important;
+}
+
+.nav-treeview > .nav-item > .nav-link.active {
+  background: linear-gradient(135deg, #3498db 0%, #2980b9 100%) !important;
+  color: white !important;
+}
+
+/* ======================== ADMINLTE BUTTON OVERRIDES ======================== */
+/* Force blue colors for all buttons */
+
+.btn-primary,
+.btn-success,
+.btn.bg-primary,
+.btn.bg-success {
+  background: linear-gradient(135deg, #3498db 0%, #2980b9 100%) !important;
+  border-color: #2980b9 !important;
+  color: white !important;
+}
+
+.btn-primary:hover,
+.btn-success:hover,
+.btn.bg-primary:hover,
+.btn.bg-success:hover {
+  background: linear-gradient(135deg, #2980b9 0%, #1e5f8f 100%) !important;
+  border-color: #1e5f8f !important;
+}
+
+.btn-primary:focus,
+.btn-success:focus,
+.btn-primary:active,
+.btn-success:active {
+  background: linear-gradient(135deg, #1e5f8f 0%, #144060 100%) !important;
+  border-color: #144060 !important;
+  box-shadow: 0 0 0 0.2rem rgba(52, 152, 219, 0.5) !important;
+}
+
+.btn.bg-gradient-primary,
+.btn.bg-gradient-success {
+  background: linear-gradient(135deg, #3498db 0%, #2980b9 100%) !important;
+  color: white !important;
+}
+
+/* Badge colors */
+.badge-primary,
+.badge-success,
+.badge.bg-primary,
+.badge.bg-success {
+  background: linear-gradient(135deg, #3498db 0%, #2980b9 100%) !important;
+  color: white !important;
+}
+
+/* Info box styling */
+.info-box-icon {
+  background: linear-gradient(135deg, #3498db 0%, #2980b9 100%) !important;
+  color: white !important;
+}
+
+.info-box-icon.bg-success,
+.info-box-icon.bg-primary {
+  background: linear-gradient(135deg, #3498db 0%, #2980b9 100%) !important;
+}
+
+/* Card headers */
+.card-header.bg-success,
+.card-header.bg-primary {
+  background: linear-gradient(135deg, #3498db 0%, #2980b9 100%) !important;
+  color: white !important;
+}
+
+/* Modals */
+.modal-header.bg-success,
+.modal-header.bg-primary {
+  background: linear-gradient(135deg, #3498db 0%, #2980b9 100%) !important;
+}
+
+/* Alerts */
+.alert-success {
+  background: linear-gradient(135deg, #d5f4e6 0%, #c8f0dc 100%) !important;
+  border-left: 4px solid #3498db !important;
+  color: #0e5738 !important;
+}
+
+/* Progress bars */
+.progress-bar,
+.progress-bar.bg-success,
+.progress-bar.bg-primary {
+  background: linear-gradient(135deg, #3498db 0%, #2980b9 100%) !important;
+}
+
+/* Dropdown menus */
+.dropdown-menu .dropdown-item.active,
+.dropdown-menu .active > a,
+.dropdown-menu .dropdown-item:active {
+  background: linear-gradient(135deg, #3498db 0%, #2980b9 100%) !important;
+  color: white !important;
+}
+
+/* ======================== FINAL COMPREHENSIVE OVERRIDES ======================== */
+/* Catch any remaining Bootstrap success/green colors */
+
+/* All success background classes */
+[class*="bg-success"],
+[class*="bg-gradient-success"],
+[class*="sidebar-dark-success"],
+[class*="sidebar-light-success"] {
+  background: linear-gradient(135deg, #3498db 0%, #2980b9 100%) !important;
+  color: white !important;
+}
+
+/* All success text classes */
+[class*="text-success"] {
+  color: #3498db !important;
+}
+
+/* All success border classes */
+[class*="border-success"] {
+  border-color: #3498db !important;
+}
+
+/* AdminLTE specific overrides */
+.nav-link.active,
+.tree-item.active {
+  background: linear-gradient(135deg, #3498db 0%, #2980b9 100%) !important;
+  color: white !important;
+}
+
+.sidebar-dark .nav-link.active {
+  background: linear-gradient(135deg, #3498db 0%, #2980b9 100%) !important;
+  color: white !important;
+  border-left-color: #1e90ff !important;
+}
+
+/* Main header bar */
+.main-header.navbar {
+  background: linear-gradient(135deg, #3498db 0%, #2980b9 100%) !important;
+}
+
+/* Navbar brand */
+.navbar .navbar-brand {
+  color: white !important;
+}
+
+/* NavBar links */
+.navbar-light .navbar-nav .nav-link {
+  color: rgba(255, 255, 255, 0.7) !important;
+}
+
+.navbar-light .navbar-nav .nav-link:hover,
+.navbar-light .navbar-nav .nav-link.active {
+  color: white !important;
+}
